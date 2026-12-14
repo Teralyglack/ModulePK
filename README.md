@@ -3,7 +3,7 @@
 
 ## Дни практики
 
-- [День 1 — Анализ потребностей заказчика](day-01/README.md)
+- [День 1: Анализ потребностей заказчика](https://github.com/Teralyglack/ModulePK/blob/Aktanov-Denis/day-1/README%20(1).md)
 - День 2
 - День 3
 - День 4
