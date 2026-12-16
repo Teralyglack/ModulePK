@@ -1,10 +1,7 @@
-# ModulePK
-Учебная практика «Анализ потребностей заказчика» · 4 курс, специальность «Разработчик программного обеспечения»
+## Ветки участников
 
-## Дни практики
-
-- [День 1: Анализ потребностей заказчика](https://github.com/Teralyglack/ModulePK/blob/Aktanov-Denis/day-1/README%20(1).md)
-- День 2
-- День 3
-- День 4
-- День 5
+| Участник | Ветка |
+| --- | --- |
+| Юля | [`Julia` ↗](https://github.com/Teralyglack/ModulePK/tree/Julia) | 
+| Денис | [`Aktanov-Denis` ↗](https://github.com/Teralyglack/ModulePK/tree/Aktanov-Denis) |
+| Эрик | [`Erik` ↗]((https://github.com/Teralyglack/ModulePK/tree/Erik)) |
