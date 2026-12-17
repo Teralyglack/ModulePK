@@ -2,7 +2,7 @@
 
 Вариант 4. Куратор учебной группы.
 
-- [Отчёт за день, задания для теста, три сценария UAT и скрипт демо]()
+- [Отчёт за день, задания для теста, три сценария UAT и скрипт демо](https://github.com/Teralyglack/ModulePK/blob/Erik/day-04/Прототипирование%20требований.docx)
 - [Кликабельный HTML-прототип](prototype.html)
 - Макеты [ленты](wireframes/01-feed.png), [карточки](wireframes/02-student.png), [группы](wireframes/03-group.png) и [порога](wireframes/04-settings.png)
 
