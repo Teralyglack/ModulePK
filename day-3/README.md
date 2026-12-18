@@ -39,9 +39,6 @@ Then отображаются дата попытки и итог, а стату
 
 <img width="677" height="251" alt="image" src="https://github.com/user-attachments/assets/11dc4ad6-6d44-457c-b480-1d607684f55f" />
 
-За cut line (не в MVP): US-04 (динамика), US-06 (мессенджер), US-07 (обновление раз в час), US-08 (экспорт), US-09 (интеграция).
-
-Контрольный вопрос: «Если реализовать только этот набор, куратор сможет увидеть систематические пропуски вовр
 
 **3. Реестр рисков**
 <img width="1666" height="371" alt="image" src="https://github.com/user-attachments/assets/dadee9c3-1ada-4909-9205-4139ae59e899" />
