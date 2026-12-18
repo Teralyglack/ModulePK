@@ -2,7 +2,7 @@
 
 Вариант 4. Куратор учебной группы.
 
-- [ТЗ, дневник, скрипт, протоколы и итоговый отчёт]([Den_4_prototip.docx](https://github.com/user-attachments/files/36532720/Den_4_prototip.docx))
+- [ТЗ, дневник, скрипт, протоколы и итоговый отчёт]([Den_4_prototip.docx])
 - [Презентация на семь слайдов](Prezentatsiya.pptx)
 - [HTML-прототип из Дня 4](https://github.com/Teralyglack/ModulePK/blob/Aktanov-Denis/day-4/prototype.html)
 
