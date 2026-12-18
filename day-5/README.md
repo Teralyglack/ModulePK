@@ -2,7 +2,7 @@
 
 Вариант 4. Куратор учебной группы.
 
-- [ТЗ, дневник, скрипт, протоколы и итоговый отчёт] ([Den_4_prototip.docx](https://github.com/user-attachments/files/36532826/Den_4_prototip.docx))
+- [ТЗ, дневник, скрипт, протоколы и итоговый отчёт] [Den_4_prototip.docx](https://github.com/user-attachments/files/36532826/Den_4_prototip.docx)
 
 - [Презентация на семь слайдов]([Uploading Prezentatsiya.pptx…]([Prezentatsiya.pptx](https://github.com/user-attachments/files/36532842/Prezentatsiya.pptx))
 
